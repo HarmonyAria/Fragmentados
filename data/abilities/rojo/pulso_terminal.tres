@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://b810mer3tjj5x"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_ii2bn"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_52mkc"]
+
+[resource]
+script = ExtResource("2_52mkc")
+id = &"pulso_terminal"
+display_name = "Pulso Terminal"
+origin_domain = 6
+description = "Último recurso bajo 8% de salud: onda de lentitud, confusión y desintegración."
+tags = PackedStringArray("aoe")
+base_cooldown = 60.0
+drawback_description = "Te deja al 1% de vida y desactiva todos los fragmentos 20 s."
+drawback_duration = 20.0

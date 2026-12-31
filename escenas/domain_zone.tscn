@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://22newwikqafd"]
+
+[ext_resource type="Script" uid="uid://chip5if38j7ff" path="res://core/world/domain_zone.gd" id="1_bo0qv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ik31s"]
+size = Vector2(140.5, 329)
+
+[node name="DomainZone" type="Area2D" unique_id=785659268]
+position = Vector2(761, 568)
+collision_layer = 0
+collision_mask = 2
+priority = 1
+script = ExtResource("1_bo0qv")
+metadata/_custom_type_script = "uid://chip5if38j7ff"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1719165941]
+position = Vector2(-6, 0)
+shape = SubResource("RectangleShape2D_ik31s")

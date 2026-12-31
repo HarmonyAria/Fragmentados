@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cd4ntiy58eu6x"]
+
+[ext_resource type="Script" uid="uid://d4nbf13qol53r" path="res://core/Components/stats_component.gd" id="1_2btya"]
+[ext_resource type="Script" uid="uid://4m63vi26705h" path="res://entities/player/player.gd" id="1_6ys1q"]
+[ext_resource type="Script" uid="uid://c57ed8n3mmfag" path="res://core/Components/movement_component.gd" id="2_6ys1q"]
+[ext_resource type="Texture2D" uid="uid://cjjh1uvwrb7w5" path="res://assets/Rey dorado.png" id="2_7dbtj"]
+[ext_resource type="Script" uid="uid://r6dbfsnq7hi4" path="res://core/Components/ability_user_component.gd" id="3_7dbtj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ticvn"]
+radius = 16.0
+height = 66.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1685519599]
+position = Vector2(-123, 1)
+collision_layer = 2
+script = ExtResource("1_6ys1q")
+
+[node name="Body" type="Polygon2D" parent="." unique_id=2013559924]
+rotation = -6.2831855
+texture = ExtResource("2_7dbtj")
+polygon = PackedVector2Array(-12, -20, 12, -20, 12, 20, -12, 20)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=406546887]
+position = Vector2(3, 0)
+shape = SubResource("CapsuleShape2D_ticvn")
+one_way_collision_margin = 0.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2029583643]
+position = Vector2(0, -1)
+zoom = Vector2(2, 2)
+
+[node name="StatsComponent" type="Node" parent="." unique_id=985709489]
+script = ExtResource("1_2btya")
+metadata/_custom_type_script = "uid://d4nbf13qol53r"
+
+[node name="MovementComponent" type="Node" parent="." unique_id=157968927]
+script = ExtResource("2_6ys1q")
+metadata/_custom_type_script = "uid://c57ed8n3mmfag"
+
+[node name="AbilityUserComponent" type="Node" parent="." unique_id=489312621]
+script = ExtResource("3_7dbtj")
+metadata/_custom_type_script = "uid://r6dbfsnq7hi4"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=848899878]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_7dbtj")

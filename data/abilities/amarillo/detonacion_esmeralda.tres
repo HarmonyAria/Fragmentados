@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://g1e3bdbwly3y"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_qhnyf"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_5dysp"]
+
+[resource]
+script = ExtResource("2_5dysp")
+id = &"detonacion_esmeralda"
+display_name = "Detonación Esmeralda"
+origin_domain = 4
+description = "Al desactivar la velocidad antes de vaciar la barra: onda que congela enemigos y da pico de fuerza."
+tags = PackedStringArray("aoe")
+base_cooldown = 0.0
+drawback_description = "La barra no puede recargarse durante el doble del tiempo habitual."

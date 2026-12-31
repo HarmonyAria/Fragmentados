@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://cyluwgd5m1sb0"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_bs7pn"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_2ygoq"]
+
+[resource]
+script = ExtResource("2_2ygoq")
+id = &"anclaje_de_red_cinetica"
+display_name = "Anclaje de Red Cinética"
+origin_domain = 1
+description = "Cable de energía para balancearse; ralentiza enemigos alcanzados 3 s."
+tags = PackedStringArray("mobility")
+base_cooldown = 6.0
+drawback_description = "Reutilización estricta de 6 s por enganche consecutivo."
+drawback_duration = 6.0

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://ba5b61lh1e4kd"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_cvbni"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_xnprx"]
+
+[resource]
+script = ExtResource("2_xnprx")
+id = &"escaneo_de_campo"
+display_name = "Escaneo de Campo"
+origin_domain = 3
+description = "Analiza el entorno y revela debilidades ocultas."
+tags = PackedStringArray("hack")
+base_cooldown = 10.0
+drawback_description = "Visión periférica reducida por estática verde durante el escaneo."

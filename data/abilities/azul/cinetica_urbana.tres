@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://bkc7cwro5lfx"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_iahqc"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_hmvo5"]
+
+[resource]
+script = ExtResource("2_hmvo5")
+id = &"cinetica_urbana"
+display_name = "Cinética Urbana"
+origin_domain = 1
+description = "Salto potenciado y escalada fluida de paredes y techos."
+tags = PackedStringArray("mobility")
+drawback_description = "Inútil en áreas abiertas sin paredes cercanas."

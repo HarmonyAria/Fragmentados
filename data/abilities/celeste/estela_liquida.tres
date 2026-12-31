@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://cwmn2ul5a2wuh"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_bs5t0"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_tk1wm"]
+
+[resource]
+script = ExtResource("2_tk1wm")
+id = &"estela_liquida"
+display_name = "Estela Líquida"
+origin_domain = 2
+description = "Estela líquida con notas que desorienta rastreadores y permite moverse en silencio."
+tags = PackedStringArray("stealth")
+base_cooldown = 15.0
+drawback_description = "Sin defensa; chocar con un enemigo disipa el camuflaje."

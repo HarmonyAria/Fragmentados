@@ -1,0 +1,1065 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Texture2D" path="torso.png" id="torso"]
+[ext_resource type="Texture2D" path="cabeza.png" id="cabeza"]
+[ext_resource type="Texture2D" path="brazo_der.png" id="brazo_der"]
+[ext_resource type="Texture2D" path="antebrazo_der.png" id="antebrazo_der"]
+[ext_resource type="Texture2D" path="brazo_izq.png" id="brazo_izq"]
+[ext_resource type="Texture2D" path="antebrazo_izq.png" id="antebrazo_izq"]
+[ext_resource type="Texture2D" path="muslo_der.png" id="muslo_der"]
+[ext_resource type="Texture2D" path="pantorrilla_der.png" id="pantorrilla_der"]
+[ext_resource type="Texture2D" path="muslo_izq.png" id="muslo_izq"]
+[ext_resource type="Texture2D" path="pantorrilla_izq.png" id="pantorrilla_izq"]
+[ext_resource type="Texture2D" path="senala.png" id="senala"]
+
+[sub_resource type="CapsuleShape2D" id="capsula"]
+radius = 14.0
+height = 96.0
+
+[sub_resource type="Animation" id="RESET"]
+resource_name = "RESET"
+length = 0.001
+loop_mode = 0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visual/Torso:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Visual/Torso/Cabeza:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Visual/Torso/BrazoDer:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Visual/Torso/BrazoDer/AntebrazoDer:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Visual/Torso/BrazoIzq:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:rotation")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Visual/Torso/MusloDer:rotation")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Visual/Torso/MusloDer/PantorrillaDer:rotation")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Visual/Torso/MusloIzq:rotation")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Visual/Torso/MusloIzq/PantorrillaIzq:rotation")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Visual/Torso/BrazoIzq/Senala:rotation")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0000, 0.0000]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Visual/Torso:position")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -346.0), Vector2(0, -346.0)]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Visual/Torso/Cabeza:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -278.0), Vector2(0, -278.0)]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Visual/Torso/BrazoDer:position")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-65, -232.0), Vector2(-65, -232.0)]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Visual/Torso/BrazoIzq:position")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.0, 0.001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(57, -232.0), Vector2(57, -232.0)]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Visual/Torso/Cabeza/Parpados:visible")
+tracks/15/interp = 0
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Visual/Torso/BrazoIzq/Senala:visible")
+tracks/16/interp = 0
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:visible")
+tracks/17/interp = 0
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="idle"]
+resource_name = "idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visual/Torso:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.0054, -0.0009, 0.0036, 0.0081, 0.0121, 0.0150, 0.0171, 0.0181, 0.0177, 0.0159, 0.0133, 0.0098, 0.0054, 0.0009, -0.0036, -0.0081, -0.0121, -0.0150, -0.0171, -0.0181, -0.0177, -0.0159, -0.0133, -0.0098]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Visual/Torso/Cabeza:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.0698, -0.0663, -0.0569, -0.0436, -0.0284, -0.0133, 0.0000, 0.0133, 0.0284, 0.0436, 0.0569, 0.0663, 0.0698, 0.0663, 0.0569, 0.0436, 0.0284, 0.0133, 0.0000, -0.0133, -0.0284, -0.0436, -0.0569, -0.0663]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Visual/Torso/BrazoDer:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0238, 0.0114, -0.0009, -0.0134, -0.0257, -0.0356, -0.0430, -0.0482, -0.0499, -0.0476, -0.0420, -0.0343, -0.0238, -0.0114, 0.0009, 0.0134, 0.0257, 0.0356, 0.0430, 0.0482, 0.0499, 0.0476, 0.0420, 0.0343]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Visual/Torso/BrazoDer/AntebrazoDer:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Visual/Torso/BrazoIzq:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.0275, -0.0209, -0.0123, -0.0031, 0.0057, 0.0149, 0.0230, 0.0291, 0.0337, 0.0361, 0.0357, 0.0326, 0.0275, 0.0209, 0.0123, 0.0031, -0.0057, -0.0149, -0.0230, -0.0291, -0.0337, -0.0361, -0.0357, -0.0326]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:rotation")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Visual/Torso/MusloDer:rotation")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Visual/Torso/MusloDer/PantorrillaDer:rotation")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Visual/Torso/MusloIzq:rotation")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Visual/Torso/MusloIzq/PantorrillaIzq:rotation")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Visual/Torso/BrazoIzq/Senala:rotation")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Visual/Torso:position")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -346.4), Vector2(0, -346.1), Vector2(0, -345.8), Vector2(0, -345.5), Vector2(0, -345.2), Vector2(0, -345.0), Vector2(0, -344.9), Vector2(0, -344.8), Vector2(0, -344.9), Vector2(0, -345.0), Vector2(0, -345.1), Vector2(0, -345.4), Vector2(0, -345.7), Vector2(0, -345.9), Vector2(0, -346.3), Vector2(0, -346.6), Vector2(0, -346.9), Vector2(0, -347.2), Vector2(0, -347.3), Vector2(0, -347.4), Vector2(0, -347.4), Vector2(0, -347.2), Vector2(0, -347.0), Vector2(0, -346.8)]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Visual/Torso/Cabeza:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -278.0), Vector2(0, -276.7), Vector2(0, -275.4), Vector2(0, -274.4), Vector2(0, -273.6), Vector2(0, -273.0), Vector2(0, -272.8), Vector2(0, -273.0), Vector2(0, -273.6), Vector2(0, -274.4), Vector2(0, -275.4), Vector2(0, -276.7), Vector2(0, -278.0), Vector2(0, -279.3), Vector2(0, -280.6), Vector2(0, -281.6), Vector2(0, -282.4), Vector2(0, -283.0), Vector2(0, -283.2), Vector2(0, -283.0), Vector2(0, -282.4), Vector2(0, -281.6), Vector2(0, -280.6), Vector2(0, -279.3)]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Visual/Torso/BrazoDer:position")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-65, -232.0), Vector2(-65, -230.7), Vector2(-65, -229.4), Vector2(-65, -228.4), Vector2(-65, -227.6), Vector2(-65, -227.0), Vector2(-65, -226.8), Vector2(-65, -227.0), Vector2(-65, -227.6), Vector2(-65, -228.4), Vector2(-65, -229.4), Vector2(-65, -230.7), Vector2(-65, -232.0), Vector2(-65, -233.3), Vector2(-65, -234.6), Vector2(-65, -235.6), Vector2(-65, -236.4), Vector2(-65, -237.0), Vector2(-65, -237.2), Vector2(-65, -237.0), Vector2(-65, -236.4), Vector2(-65, -235.6), Vector2(-65, -234.6), Vector2(-65, -233.3)]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Visual/Torso/BrazoIzq:position")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(57, -232.0), Vector2(57, -230.7), Vector2(57, -229.4), Vector2(57, -228.4), Vector2(57, -227.6), Vector2(57, -227.0), Vector2(57, -226.8), Vector2(57, -227.0), Vector2(57, -227.6), Vector2(57, -228.4), Vector2(57, -229.4), Vector2(57, -230.7), Vector2(57, -232.0), Vector2(57, -233.3), Vector2(57, -234.6), Vector2(57, -235.6), Vector2(57, -236.4), Vector2(57, -237.0), Vector2(57, -237.2), Vector2(57, -237.0), Vector2(57, -236.4), Vector2(57, -235.6), Vector2(57, -234.6), Vector2(57, -233.3)]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Visual/Torso/Cabeza/Parpados:visible")
+tracks/15/interp = 0
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 1.4, 1.52),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Visual/Torso/BrazoIzq/Senala:visible")
+tracks/16/interp = 0
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:visible")
+tracks/17/interp = 0
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="talk"]
+resource_name = "talk"
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visual/Torso:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.0033, -0.0005, 0.0022, 0.0050, 0.0074, 0.0092, 0.0105, 0.0112, 0.0109, 0.0098, 0.0082, 0.0061, 0.0033, 0.0005, -0.0022, -0.0050, -0.0074, -0.0092, -0.0105, -0.0112, -0.0109, -0.0098, -0.0082, -0.0061]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Visual/Torso/Cabeza:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.1222, -0.1164, -0.1012, -0.0796, -0.0549, -0.0303, -0.0087, 0.0128, 0.0375, 0.0622, 0.0837, 0.0989, 0.1047, 0.0989, 0.0837, 0.0622, 0.0375, 0.0128, -0.0087, -0.0303, -0.0549, -0.0796, -0.1012, -0.1164]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Visual/Torso/BrazoDer:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0698, 0.0831, 0.1183, 0.1680, 0.2250, 0.2819, 0.3316, 0.3813, 0.4383, 0.4952, 0.5449, 0.5801, 0.5934, 0.5801, 0.5449, 0.4952, 0.4383, 0.3813, 0.3316, 0.2819, 0.2250, 0.1680, 0.1183, 0.0831]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Visual/Torso/BrazoDer/AntebrazoDer:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Visual/Torso/BrazoIzq:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.4363, -0.3866, -0.3297, -0.2727, -0.2230, -0.1879, -0.1745, -0.1879, -0.2230, -0.2727, -0.3297, -0.3866, -0.4363, -0.4860, -0.5430, -0.6000, -0.6497, -0.6848, -0.6981, -0.6848, -0.6497, -0.6000, -0.5430, -0.4860]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:rotation")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Visual/Torso/MusloDer:rotation")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Visual/Torso/MusloDer/PantorrillaDer:rotation")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Visual/Torso/MusloIzq:rotation")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Visual/Torso/MusloIzq/PantorrillaIzq:rotation")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Visual/Torso/BrazoIzq/Senala:rotation")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Visual/Torso:position")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -346.3), Vector2(0, -346.0), Vector2(0, -345.9), Vector2(0, -345.7), Vector2(0, -345.5), Vector2(0, -345.4), Vector2(0, -345.3), Vector2(0, -345.3), Vector2(0, -345.3), Vector2(0, -345.4), Vector2(0, -345.5), Vector2(0, -345.6), Vector2(0, -345.8), Vector2(0, -346.0), Vector2(0, -346.2), Vector2(0, -346.4), Vector2(0, -346.6), Vector2(0, -346.7), Vector2(0, -346.8), Vector2(0, -346.9), Vector2(0, -346.8), Vector2(0, -346.8), Vector2(0, -346.6), Vector2(0, -346.5)]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Visual/Torso/Cabeza:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -278.0), Vector2(0, -277.2), Vector2(0, -276.4), Vector2(0, -275.8), Vector2(0, -275.3), Vector2(0, -274.9), Vector2(0, -274.8), Vector2(0, -274.9), Vector2(0, -275.3), Vector2(0, -275.8), Vector2(0, -276.4), Vector2(0, -277.2), Vector2(0, -278.0), Vector2(0, -278.8), Vector2(0, -279.6), Vector2(0, -280.2), Vector2(0, -280.7), Vector2(0, -281.1), Vector2(0, -281.2), Vector2(0, -281.1), Vector2(0, -280.7), Vector2(0, -280.2), Vector2(0, -279.6), Vector2(0, -278.8)]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Visual/Torso/BrazoDer:position")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-65, -232.0), Vector2(-65, -231.2), Vector2(-65, -230.4), Vector2(-65, -229.8), Vector2(-65, -229.3), Vector2(-65, -228.9), Vector2(-65, -228.8), Vector2(-65, -228.9), Vector2(-65, -229.3), Vector2(-65, -229.8), Vector2(-65, -230.4), Vector2(-65, -231.2), Vector2(-65, -232.0), Vector2(-65, -232.8), Vector2(-65, -233.6), Vector2(-65, -234.2), Vector2(-65, -234.7), Vector2(-65, -235.1), Vector2(-65, -235.2), Vector2(-65, -235.1), Vector2(-65, -234.7), Vector2(-65, -234.2), Vector2(-65, -233.6), Vector2(-65, -232.8)]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Visual/Torso/BrazoIzq:position")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(57, -232.0), Vector2(57, -231.2), Vector2(57, -230.4), Vector2(57, -229.8), Vector2(57, -229.3), Vector2(57, -228.9), Vector2(57, -228.8), Vector2(57, -228.9), Vector2(57, -229.3), Vector2(57, -229.8), Vector2(57, -230.4), Vector2(57, -231.2), Vector2(57, -232.0), Vector2(57, -232.8), Vector2(57, -233.6), Vector2(57, -234.2), Vector2(57, -234.7), Vector2(57, -235.1), Vector2(57, -235.2), Vector2(57, -235.1), Vector2(57, -234.7), Vector2(57, -234.2), Vector2(57, -233.6), Vector2(57, -232.8)]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Visual/Torso/Cabeza/Parpados:visible")
+tracks/15/interp = 0
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 0.7, 0.82),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Visual/Torso/BrazoIzq/Senala:visible")
+tracks/16/interp = 0
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:visible")
+tracks/17/interp = 0
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="gesto"]
+resource_name = "gesto"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visual/Torso:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.0719, -0.0701, -0.0684, -0.0667, -0.0652, -0.0641, -0.0632, -0.0628, -0.0630, -0.0637, -0.0647, -0.0660, -0.0677, -0.0695, -0.0712, -0.0729, -0.0745, -0.0756, -0.0764, -0.0768, -0.0766, -0.0759, -0.0749, -0.0736]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Visual/Torso/Cabeza:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.1840, -0.1811, -0.1776, -0.1741, -0.1706, -0.1672, -0.1645, -0.1624, -0.1610, -0.1606, -0.1613, -0.1629, -0.1650, -0.1680, -0.1715, -0.1749, -0.1784, -0.1818, -0.1846, -0.1866, -0.1881, -0.1885, -0.1878, -0.1862]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Visual/Torso/BrazoDer:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0092, 0.0044, -0.0004, -0.0052, -0.0099, -0.0137, -0.0166, -0.0185, -0.0192, -0.0183, -0.0161, -0.0132, -0.0092, -0.0044, 0.0004, 0.0052, 0.0099, 0.0137, 0.0166, 0.0185, 0.0192, 0.0183, 0.0161, 0.0132]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Visual/Torso/BrazoDer/AntebrazoDer:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Visual/Torso/BrazoIzq:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.5691, -0.5666, -0.5632, -0.5597, -0.5563, -0.5528, -0.5496, -0.5473, -0.5456, -0.5446, -0.5448, -0.5460, -0.5479, -0.5504, -0.5538, -0.5573, -0.5607, -0.5642, -0.5674, -0.5697, -0.5715, -0.5724, -0.5722, -0.5710]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:rotation")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Visual/Torso/MusloDer:rotation")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Visual/Torso/MusloDer/PantorrillaDer:rotation")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Visual/Torso/MusloIzq:rotation")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Visual/Torso/MusloIzq/PantorrillaIzq:rotation")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Visual/Torso/BrazoIzq/Senala:rotation")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Visual/Torso:position")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -350.9), Vector2(0, -350.8), Vector2(0, -350.7), Vector2(0, -350.6), Vector2(0, -350.5), Vector2(0, -350.4), Vector2(0, -350.4), Vector2(0, -350.3), Vector2(0, -350.4), Vector2(0, -350.4), Vector2(0, -350.4), Vector2(0, -350.5), Vector2(0, -350.6), Vector2(0, -350.7), Vector2(0, -350.8), Vector2(0, -350.9), Vector2(0, -351.0), Vector2(0, -351.1), Vector2(0, -351.1), Vector2(0, -351.1), Vector2(0, -351.1), Vector2(0, -351.1), Vector2(0, -351.0), Vector2(0, -350.9)]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Visual/Torso/Cabeza:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -278.0), Vector2(0, -277.5), Vector2(0, -277.0), Vector2(0, -276.6), Vector2(0, -276.3), Vector2(0, -276.1), Vector2(0, -276.0), Vector2(0, -276.1), Vector2(0, -276.3), Vector2(0, -276.6), Vector2(0, -277.0), Vector2(0, -277.5), Vector2(0, -278.0), Vector2(0, -278.5), Vector2(0, -279.0), Vector2(0, -279.4), Vector2(0, -279.7), Vector2(0, -279.9), Vector2(0, -280.0), Vector2(0, -279.9), Vector2(0, -279.7), Vector2(0, -279.4), Vector2(0, -279.0), Vector2(0, -278.5)]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Visual/Torso/BrazoDer:position")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-65, -232.0), Vector2(-65, -231.5), Vector2(-65, -231.0), Vector2(-65, -230.6), Vector2(-65, -230.3), Vector2(-65, -230.1), Vector2(-65, -230.0), Vector2(-65, -230.1), Vector2(-65, -230.3), Vector2(-65, -230.6), Vector2(-65, -231.0), Vector2(-65, -231.5), Vector2(-65, -232.0), Vector2(-65, -232.5), Vector2(-65, -233.0), Vector2(-65, -233.4), Vector2(-65, -233.7), Vector2(-65, -233.9), Vector2(-65, -234.0), Vector2(-65, -233.9), Vector2(-65, -233.7), Vector2(-65, -233.4), Vector2(-65, -233.0), Vector2(-65, -232.5)]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Visual/Torso/BrazoIzq:position")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.0, 0.0833, 0.1667, 0.25, 0.3333, 0.4167, 0.5, 0.5833, 0.6667, 0.75, 0.8333, 0.9167, 1.0, 1.0833, 1.1667, 1.25, 1.3333, 1.4167, 1.5, 1.5833, 1.6667, 1.75, 1.8333, 1.9167),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(57, -232.0), Vector2(57, -231.5), Vector2(57, -231.0), Vector2(57, -230.6), Vector2(57, -230.3), Vector2(57, -230.1), Vector2(57, -230.0), Vector2(57, -230.1), Vector2(57, -230.3), Vector2(57, -230.6), Vector2(57, -231.0), Vector2(57, -231.5), Vector2(57, -232.0), Vector2(57, -232.5), Vector2(57, -233.0), Vector2(57, -233.4), Vector2(57, -233.7), Vector2(57, -233.9), Vector2(57, -234.0), Vector2(57, -233.9), Vector2(57, -233.7), Vector2(57, -233.4), Vector2(57, -233.0), Vector2(57, -232.5)]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Visual/Torso/Cabeza/Parpados:visible")
+tracks/15/interp = 0
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 1.6, 1.72),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Visual/Torso/BrazoIzq/Senala:visible")
+tracks/16/interp = 0
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:visible")
+tracks/17/interp = 0
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="jump"]
+resource_name = "jump"
+length = 0.9
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visual/Torso:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0384, 0.0972, 0.1575, 0.2004, 0.2075, 0.1765, 0.1207, 0.0541, -0.0091, -0.0550, -0.0697, -0.0545, -0.0202, 0.0259, 0.0759, 0.1224, 0.1578, 0.1745, 0.1677, 0.1409, 0.1025, 0.0608, 0.0238]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Visual/Torso/Cabeza:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, -0.0087, -0.0212, -0.0365, -0.0535, -0.0714, -0.0891, -0.1055, -0.1198, -0.1309, -0.1378, -0.1395, -0.1369, -0.1309, -0.1221, -0.1110, -0.0983, -0.0843, -0.0698, -0.0551, -0.0410, -0.0278, -0.0163, -0.0068]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Visual/Torso/BrazoDer:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0569, 0.1280, 0.2275, 0.3697, 0.5614, 0.8238, 1.1637, 1.5206, 1.8339, 2.0429, 2.0889, 1.9793, 1.7602, 1.4695, 1.1452, 0.8251, 0.5471, 0.3491, 0.2060, 0.1164, 0.0654, 0.0388, 0.0218]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Visual/Torso/BrazoDer/AntebrazoDer:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Visual/Torso/BrazoIzq:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0979, 0.2621, 0.4074, 0.4485, 0.3086, -0.0363, -0.5421, -1.1047, -1.6198, -1.9831, -2.0923, -1.9607, -1.6691, -1.2751, -0.8363, -0.4100, -0.0539, 0.1745, 0.2848, 0.2909, 0.2291, 0.1357, 0.0473]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:rotation")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Visual/Torso/MusloDer:rotation")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, -0.1159, -0.2912, -0.4749, -0.6157, -0.6631, -0.6130, -0.5037, -0.3668, -0.2338, -0.1362, -0.1050, -0.1381, -0.2120, -0.3095, -0.4135, -0.5069, -0.5726, -0.5934, -0.5503, -0.4538, -0.3272, -0.1939, -0.0771]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Visual/Torso/MusloDer/PantorrillaDer:rotation")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0524, 0.2335, 0.5083, 0.7951, 1.0127, 1.0805, 0.9916, 0.8065, 0.5770, 0.3549, 0.1922, 0.1399, 0.1943, 0.3164, 0.4781, 0.6514, 0.8081, 0.9203, 0.9599, 0.8982, 0.7518, 0.5574, 0.3517, 0.1711]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Visual/Torso/MusloIzq:rotation")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, -0.0891, -0.2255, -0.3658, -0.4662, -0.4845, -0.4150, -0.2884, -0.1374, 0.0057, 0.1084, 0.1388, 0.0993, 0.0144, -0.0978, -0.2189, -0.3308, -0.4151, -0.4538, -0.4335, -0.3633, -0.2640, -0.1564, -0.0615]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Visual/Torso/MusloIzq/PantorrillaIzq:rotation")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0524, 0.2014, 0.4267, 0.6631, 0.8450, 0.9078, 0.8467, 0.7108, 0.5397, 0.3729, 0.2498, 0.2095, 0.2492, 0.3392, 0.4583, 0.5855, 0.6994, 0.7789, 0.8029, 0.7469, 0.6244, 0.4647, 0.2967, 0.1496]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Visual/Torso/BrazoIzq/Senala:rotation")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Visual/Torso:position")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -344.9), Vector2(0, -336.7), Vector2(0, -325.2), Vector2(0, -322.6), Vector2(0, -323.0), Vector2(0, -335.6), Vector2(0, -364.7), Vector2(0, -406.0), Vector2(0, -449.5), Vector2(0, -497.2), Vector2(0, -530.0), Vector2(0, -539.2), Vector2(0, -525.9), Vector2(0, -497.7), Vector2(0, -457.4), Vector2(0, -419.2), Vector2(0, -384.1), Vector2(0, -353.9), Vector2(0, -334.1), Vector2(0, -324.1), Vector2(0, -321.6), Vector2(0, -322.7), Vector2(0, -328.5), Vector2(0, -340.0)]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Visual/Torso/Cabeza:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0), Vector2(0, -278.0)]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Visual/Torso/BrazoDer:position")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0), Vector2(-65, -232.0)]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Visual/Torso/BrazoIzq:position")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.0, 0.0375, 0.075, 0.1125, 0.15, 0.1875, 0.225, 0.2625, 0.3, 0.3375, 0.375, 0.4125, 0.45, 0.4875, 0.525, 0.5625, 0.6, 0.6375, 0.675, 0.7125, 0.75, 0.7875, 0.825, 0.8625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0), Vector2(57, -232.0)]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Visual/Torso/Cabeza/Parpados:visible")
+tracks/15/interp = 0
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Visual/Torso/BrazoIzq/Senala:visible")
+tracks/16/interp = 0
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Visual/Torso/BrazoIzq/AntebrazoIzq:visible")
+tracks/17/interp = 0
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="lib"]
+_data = {
+&"RESET": SubResource("RESET"),
+&"idle": SubResource("idle"),
+&"talk": SubResource("talk"),
+&"gesto": SubResource("gesto"),
+&"jump": SubResource("jump")
+}
+
+[node name="Nino" type="CharacterBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -48)
+shape = SubResource("capsula")
+
+[node name="Visual" type="Node2D" parent="."]
+texture_filter = 4
+scale = Vector2(0.067, 0.067)
+
+[node name="Torso" type="Sprite2D" parent="Visual"]
+z_index = 11
+z_as_relative = false
+position = Vector2(0, -346.0)
+texture = ExtResource("torso")
+centered = false
+offset = Vector2(-89, -297)
+
+[node name="Cabeza" type="Sprite2D" parent="Visual/Torso"]
+z_index = 15
+z_as_relative = false
+position = Vector2(0, -278)
+texture = ExtResource("cabeza")
+centered = false
+offset = Vector2(-108, -224)
+
+[node name="BrazoDer" type="Sprite2D" parent="Visual/Torso"]
+z_index = 19
+z_as_relative = false
+position = Vector2(-65, -232)
+texture = ExtResource("brazo_der")
+centered = false
+offset = Vector2(-75, -27)
+
+[node name="AntebrazoDer" type="Sprite2D" parent="Visual/Torso/BrazoDer"]
+z_index = 20
+z_as_relative = false
+position = Vector2(-44, 94)
+texture = ExtResource("antebrazo_der")
+centered = false
+offset = Vector2(-26, -15)
+
+[node name="BrazoIzq" type="Sprite2D" parent="Visual/Torso"]
+z_index = 5
+z_as_relative = false
+position = Vector2(57, -232)
+texture = ExtResource("brazo_izq")
+centered = false
+offset = Vector2(-27, -31)
+
+[node name="AntebrazoIzq" type="Sprite2D" parent="Visual/Torso/BrazoIzq"]
+z_index = 6
+z_as_relative = false
+position = Vector2(67, 47)
+texture = ExtResource("antebrazo_izq")
+centered = false
+offset = Vector2(-21, -19)
+
+[node name="MusloDer" type="Sprite2D" parent="Visual/Torso"]
+z_index = 10
+z_as_relative = false
+position = Vector2(-37, 10)
+texture = ExtResource("muslo_der")
+centered = false
+offset = Vector2(-56, -27)
+
+[node name="PantorrillaDer" type="Sprite2D" parent="Visual/Torso/MusloDer"]
+z_index = 9
+z_as_relative = false
+position = Vector2(-10, 115)
+texture = ExtResource("pantorrilla_der")
+centered = false
+offset = Vector2(-59, -22)
+
+[node name="MusloIzq" type="Sprite2D" parent="Visual/Torso"]
+z_index = 7
+z_as_relative = false
+position = Vector2(47, 10)
+texture = ExtResource("muslo_izq")
+centered = false
+offset = Vector2(-46, -30)
+
+[node name="PantorrillaIzq" type="Sprite2D" parent="Visual/Torso/MusloIzq"]
+z_index = 6
+z_as_relative = false
+position = Vector2(1, 113)
+texture = ExtResource("pantorrilla_izq")
+centered = false
+offset = Vector2(-29, -28)
+
+[node name="Senala" type="Sprite2D" parent="Visual/Torso/BrazoIzq"]
+z_index = 4
+z_as_relative = false
+position = Vector2(71, 50)
+visible = false
+texture = ExtResource("senala")
+centered = false
+offset = Vector2(-20, -175)
+
+[node name="Parpados" type="Node2D" parent="Visual/Torso/Cabeza"]
+visible = false
+
+[node name="Ojo0" type="Polygon2D" parent="Visual/Torso/Cabeza/Parpados"]
+color = Color(0.965, 0.741, 0.584, 1)
+polygon = PackedVector2Array(20.0, -104.0, 18.6, -99.0, 14.4, -94.8, 8.3, -92.0, 1.0, -91.0, -6.3, -92.0, -12.4, -94.8, -16.6, -99.0, -18.0, -104.0, -16.6, -109.0, -12.4, -113.2, -6.3, -116.0, 1.0, -117.0, 8.3, -116.0, 14.4, -113.2, 18.6, -109.0)
+
+[node name="Linea0" type="Line2D" parent="Visual/Torso/Cabeza/Parpados"]
+points = PackedVector2Array(-18, -104, 1, -98, 20, -104)
+width = 4.0
+default_color = Color(0.14, 0.09, 0.09, 1)
+
+[node name="Ojo1" type="Polygon2D" parent="Visual/Torso/Cabeza/Parpados"]
+color = Color(0.965, 0.741, 0.584, 1)
+polygon = PackedVector2Array(72.0, -114.0, 70.9, -109.0, 67.9, -104.8, 63.4, -102.0, 58.0, -101.0, 52.6, -102.0, 48.1, -104.8, 45.1, -109.0, 44.0, -114.0, 45.1, -119.0, 48.1, -123.2, 52.6, -126.0, 58.0, -127.0, 63.4, -126.0, 67.9, -123.2, 70.9, -119.0)
+
+[node name="Linea1" type="Line2D" parent="Visual/Torso/Cabeza/Parpados"]
+points = PackedVector2Array(44, -114, 58, -108, 72, -114)
+width = 4.0
+default_color = Color(0.14, 0.09, 0.09, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries/ = SubResource("lib")
+playback_default_blend_time = 0.25

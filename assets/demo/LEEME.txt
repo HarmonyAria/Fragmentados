@@ -1,0 +1,16 @@
+TUS TEXTURAS PARA LA DEMO
+Pon aquí tus PNG con estos nombres exactos. Si un archivo falta, se ve el dibujo provisional.
+
+Fondos de la cinemática (1152 x 648), uno por toma:
+  reino.png  zoom.png  maldice.png  alcantarilla.png  absorbe.png
+  sala.png  parasito.png  semanas.png  rey.png  amalgama.png
+  fragmentacion.png  monologo.png  cristal_roto.png
+
+Juego:
+  encapuchado.png   personaje de las plataformas, mirando a la derecha (unos 40 x 66)
+  monstruo.png      la amalgama en la pelea (unos 160 x 180)
+  suelo.png         textura que se repite en suelos y paredes (p. ej. 64 x 64)
+
+Segunda demo:
+  atardecer.png (1152 x 648)   casa.png   arbol.png
+  jugador2_femenino.png   jugador2_masculino.png   npc_triste.png  (una sola imagen por personaje)

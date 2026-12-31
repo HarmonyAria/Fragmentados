@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://thlbabpluasl"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_13gcx"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_pdw15"]
+
+[resource]
+script = ExtResource("2_pdw15")
+id = &"mimetismo_genetico"
+display_name = "Mimetismo Genético"
+origin_domain = 3
+description = "Adopta la forma y una habilidad menor de un enemigo escaneado."
+tags = PackedStringArray()
+base_cooldown = 20.0
+drawback_description = "Inmovilizado y vulnerable 1.5 s al inicio y al terminar."
+drawback_duration = 1.5

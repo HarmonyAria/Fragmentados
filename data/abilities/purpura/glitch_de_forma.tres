@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://pvfje1vrvibt"]
+
+[ext_resource type="Script" uid="uid://p0v51y4faa6t" path="res://core/abilities/ability_modifier.gd" id="1_xufe8"]
+[ext_resource type="Script" uid="uid://ceb2fkhxocrdi" path="res://core/abilities/ability_data.gd" id="2_dv5bh"]
+
+[resource]
+script = ExtResource("2_dv5bh")
+id = &"glitch_de_forma"
+display_name = "Glitch de Forma"
+origin_domain = 0
+description = "Altera la estructura de enemigos cercanos y los hace dañarse entre sí."
+tags = PackedStringArray("aoe")
+base_cooldown = 8.0
+drawback_description = "Vulnerable a ataques físicos frontales."
+drawback_duration = 2.0
