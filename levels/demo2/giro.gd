@@ -1,3 +1,4 @@
+@tool
 extends Node2D
 ## Funde dos vistas de un personaje (3/4 y lateral) sin fantasmas: cada una se dibuja entera
 ## en su SubViewport y un shader las mezcla. Solo trabaja mientras dura el giro.

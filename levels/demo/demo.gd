@@ -32,7 +32,10 @@ enum Stage { TITLE, STORY, PLATFORMS, FIGHT, END }
 	[&"monologo", "«Y cuando no quede nadie que recuerde estar entero... yo seguiré teniendo hambre.»"],
 	[&"cristal_roto", "..."],
 ]
-@export_multiline var ending_text: String = "Fin de la primera demo."
+@export_group("Final")
+## Texto sobre la cortina negra y escena que sigue.
+@export var curtain_text: String = "Siglos después..."
+@export_file("*.tscn") var next_scene: String = "res://levels/demo2/demo2.tscn"
 ## El rey no puede ganar: al bajarle esta fracción de vida, o al pasar este tiempo, el monstruo vence.
 @export var boss_breaks_at: float = 0.4
 @export var fight_limit: float = 75.0
@@ -107,10 +110,7 @@ func _screen(message: String, button: String, align: VerticalAlignment) -> void:
 
 
 func _on_button() -> void:
-	if _stage == Stage.END:
-		get_tree().reload_current_scene()
-	else:
-		_play(prologue_shots, _start_platforms)
+	_play(prologue_shots, _start_platforms)
 
 
 # --- Cinemática --------------------------------------------------------------
@@ -337,7 +337,29 @@ func _finish() -> void:
 	_clear_level()
 	_art.show()
 	_art.queue_redraw()
-	_screen(ending_text, "Volver al inicio", VERTICAL_ALIGNMENT_TOP)
+	_screen("", "", VERTICAL_ALIGNMENT_TOP)
+	_curtain()
+
+
+## Cortina negra con el salto en el tiempo; al terminar carga la siguiente escena.
+func _curtain() -> void:
+	var curtain := ColorRect.new()
+	curtain.color = Color.BLACK
+	curtain.set_anchors_preset(Control.PRESET_FULL_RECT)
+	curtain.modulate.a = 0.0
+	_ui.add_child(curtain)
+	var label := Label.new()
+	label.text = curtain_text
+	label.set_anchors_preset(Control.PRESET_FULL_RECT)
+	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	label.add_theme_font_override(&"font", load("res://assets/ui/cristalina.ttf"))
+	label.add_theme_font_size_override(&"font_size", 40)
+	curtain.add_child(label)
+	var tween: Tween = create_tween()
+	tween.tween_property(curtain, "modulate:a", 1.0, 2.0)
+	tween.tween_interval(3.0)
+	tween.tween_callback(get_tree().change_scene_to_file.bind(next_scene))
 
 
 func _solid(rect: Rect2, color: Color) -> void:

@@ -1,3 +1,4 @@
+@tool
 extends Node2D
 ## El sol del fondo, agrietándose por fases, y la luz que sigue dando.
 ## res://assets/sol/fase_0.png es el recorte del cielo; fase_1..fase_4 son la misma imagen con la grieta.

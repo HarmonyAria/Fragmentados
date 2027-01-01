@@ -1,3 +1,4 @@
+@tool
 class_name DemoArt
 extends RefCounted
 ## Dibujos de la cinemática y figuras de la demo. Coordenadas para 1152 x 648.

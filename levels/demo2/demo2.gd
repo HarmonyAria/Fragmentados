@@ -1,3 +1,4 @@
+@tool
 extends Node2D
 ## Segunda demo (cerrada): casa -> caminata con vecinos -> árbol -> conversación -> el sol agrietado.
 ## Abre levels/demo2/demo2.tscn y pulsa F6. Los textos se editan en el Inspector (nodo raíz).
@@ -82,9 +83,20 @@ var _touch: CanvasLayer
 var _arrows: Array[TouchScreenButton] = []
 var _front: Node2D  # plantas por delante de los personajes
 
+## Escena que abre "Volver a empezar".
+@export_file("*.tscn") var restart_scene: String = "res://levels/demo/demo.tscn"
+
+## Solo en el editor: qué momento de la demo se dibuja.
+@export_enum("Menú", "Pueblo", "Sentados", "De la mano") var vista_previa: int = 1:
+	set(value):
+		vista_previa = value
+		if Engine.is_editor_hint() and is_node_ready():
+			_preview()
+
 
 func _ready() -> void:
-	InputSetup.ensure_actions()
+	if not Engine.is_editor_hint():
+		InputSetup.ensure_actions()
 	var layer := CanvasLayer.new()
 	add_child(layer)
 	_text = Label.new()
@@ -109,7 +121,7 @@ func _ready() -> void:
 		button.add_theme_font_size_override(&"font_size", 22)
 		button.pressed.connect(choose.bind(female))
 		_menu.add_child(button)
-		if female == GameSession.female:
+		if not Engine.is_editor_hint() and female == GameSession.female:
 			button.grab_focus.call_deferred()
 	_text.text = "Elige tu personaje"
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
@@ -164,9 +176,37 @@ func _ready() -> void:
 	_text.add_theme_font_override(&"font", letters)
 	for button: Node in _menu.get_children() + _final.get_children():
 		(button as Control).add_theme_font_override(&"font", letters)
+	if Engine.is_editor_hint():
+		layer.visible = false
+		_dialog.visible = false
+		set_process(false)
+		set_process_unhandled_input(false)
+		_preview()
+		return
 	_build_touch()
 	get_viewport().size_changed.connect(_fit_screen)
 	_fit_screen()
+
+
+## Coloca la demo en un momento fijo para verla en el editor.
+func _preview() -> void:
+	_stage = [Stage.CHOOSE, Stage.WALK, Stage.TALK, Stage.TALK][vista_previa]
+	_x = 900.0 if vista_previa < 2 else TREE_X - 210.0
+	_noa_x = _x
+	_page = -1
+	if vista_previa >= 2:
+		var pose: Pose = Pose.SIT if vista_previa == 2 else Pose.HANDS
+		for i: int in talk.size():
+			if talk[i][2] == pose:
+				_page = i
+				break
+		_close = 1.0
+		_stand = 1.0 if pose == Pose.HANDS else 0.0
+		_hands_time = 2.0
+		_noa_x = _talk_x(pose)
+	else:
+		_close = 0.0
+	queue_redraw()
 
 
 ## La escena está dibujada para 1152x648: en pantallas más anchas se amplía, pegada al suelo, hasta llenarlas.
@@ -252,13 +292,12 @@ func _music(song: StringName) -> void:
 			created.volume_db = -60.0
 			add_child(created)
 			_players.append(created)
-	var path: String = "res://assets/musica/%s.wav" % song
+	var path: String = "res://assets/musica/%s.ogg" % song
 	if not ResourceLoader.exists(path):
 		push_warning("demo2: no encuentro " + path)
 		return
-	var stream: AudioStreamWAV = load(path)
-	stream.loop_end = int(stream.get_length() * stream.mix_rate)
-	stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
+	var stream: AudioStreamOggVorbis = load(path)
+	stream.loop = true
 	var old: AudioStreamPlayer = _players[0]
 	var new: AudioStreamPlayer = _players[1]
 	_players.reverse()
@@ -333,8 +372,13 @@ func _build_ui() -> void:
 		button.text = text
 		_style(button)
 		button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-		button.pressed.connect(get_tree().reload_current_scene if text != "Salir" else get_tree().quit)
+		button.pressed.connect(_restart if text != "Salir" else get_tree().quit)
 		_final.add_child(button)
+
+
+func _restart() -> void:
+	get_viewport().canvas_transform = Transform2D.IDENTITY  # _fit_screen la deja ampliada
+	get_tree().change_scene_to_file(restart_scene)
 
 
 ## Zona ocupada por el dibujo: une las manchas grandes e ignora marcas de agua y motas.

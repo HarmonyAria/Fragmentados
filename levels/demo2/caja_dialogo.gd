@@ -1,3 +1,4 @@
+@tool
 extends CanvasLayer
 ## Caja de diálogo: retrato animado, nombre con su color, escritura letra a letra y blips.
 

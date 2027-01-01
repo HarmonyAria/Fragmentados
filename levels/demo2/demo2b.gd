@@ -1,3 +1,4 @@
+@tool
 extends "res://levels/demo2/demo2.gd"
 ## Demo 2b: la promesa de Año Nuevo. El sol no se rompe; los dos se quedan juntos bajo fuegos artificiales.
 ## Abre levels/demo2/demo2b.tscn y pulsa F6. Sus textos están en el Inspector.
@@ -5,7 +6,8 @@ extends "res://levels/demo2/demo2.gd"
 
 func _ready() -> void:
 	super()
-	_final.position.y = 50.0  # arriba, para no tapar a los dos
+	if not Engine.is_editor_hint():
+		_final.position.y = 50.0  # arriba, para no tapar a los dos
 
 
 ## Aquí la protagonista se llama Ari. La caja sigue recibiendo "Tú" (retrato y estilo); solo se cambia el nombre ya escrito.
