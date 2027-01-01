@@ -32,6 +32,11 @@ enum Stage { TITLE, STORY, PLATFORMS, FIGHT, END }
 	[&"monologo", "«Y cuando no quede nadie que recuerde estar entero... yo seguiré teniendo hambre.»"],
 	[&"cristal_roto", "..."],
 ]
+@export_group("Voz de la amalgama")
+## Suena durante las tomas "monologo"; el texto avanza con ella.
+@export var monologue_voice: AudioStream = preload("res://assets/musica/amalgama_monologo.ogg")
+## Segundo del audio en que entra cada línea del monólogo.
+@export var monologue_times: PackedFloat32Array = [0.0, 5.44, 9.35, 13.29]
 @export_group("Final")
 ## Texto sobre la cortina negra y escena que sigue.
 @export var curtain_text: String = "Siglos después..."
@@ -57,6 +62,7 @@ var _ui: CanvasLayer
 var _art: Control
 var _text: Label
 var _button: Button
+var _voice: AudioStreamPlayer
 var _hud: CrystalHud
 var _world: Node2D  # el nivel actual; se libera entero al cambiar
 var _player: PlayerCharacter
@@ -88,6 +94,9 @@ func _ready() -> void:
 	_text.add_theme_constant_override(&"outline_size", 8)
 	_text.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_ui.add_child(_text)
+	_voice = AudioStreamPlayer.new()
+	_voice.stream = monologue_voice
+	add_child(_voice)
 	_button = Button.new()
 	_button.add_theme_font_size_override(&"font_size", 24)
 	_button.custom_minimum_size = Vector2(220, 52)
@@ -132,6 +141,38 @@ func _next_shot() -> void:
 		return
 	_time = 0.0
 	_screen(_shots[_page][1], "", VERTICAL_ALIGNMENT_BOTTOM)
+	_voice_line()
+
+
+## Número de línea dentro del monólogo, o -1 si la toma no es del monólogo.
+func _monologue_index() -> int:
+	if _stage != Stage.STORY or _page >= _shots.size() or _shots[_page][0] != &"monologo":
+		return -1
+	var index: int = 0
+	while _page - index > 0 and _shots[_page - index - 1][0] == &"monologo":
+		index += 1
+	return index
+
+
+func _voice_line() -> void:
+	var line: int = _monologue_index()
+	if line < 0 or line >= monologue_times.size():
+		_voice.stop()
+		return
+	var at: float = monologue_times[line]
+	# si el jugador adelanta el texto, la voz salta con él
+	if not _voice.playing:
+		_voice.play(at)
+	elif absf(_voice.get_playback_position() - at) > 0.25:
+		_voice.seek(at)
+
+
+## La línea acaba cuando empieza la siguiente o cuando termina el audio.
+func _voice_line_over() -> bool:
+	var line: int = _monologue_index()
+	if line + 1 < monologue_times.size() and _shots[_page + 1][0] == &"monologo":
+		return _voice.get_playback_position() >= monologue_times[line + 1]
+	return not _voice.playing
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -288,7 +329,8 @@ func _process(delta: float) -> void:
 		Stage.STORY:
 			_text.visible_ratio = minf(_time / 1.8, 1.0)
 			_art.queue_redraw()
-			if _time > 6.0:  # avanza sola
+			var voiced: bool = _monologue_index() >= 0 and _monologue_index() < monologue_times.size()
+			if (_voice_line_over() and _time > 0.5) if voiced else _time > 6.0:  # avanza sola
 				_next_shot()
 		Stage.PLATFORMS:
 			_platform_step()
@@ -333,6 +375,7 @@ func _defeat() -> void:
 
 
 func _finish() -> void:
+	_voice.stop()
 	_stage = Stage.END
 	_clear_level()
 	_art.show()

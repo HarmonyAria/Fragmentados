@@ -50,7 +50,6 @@ var _hand_gap: float = 41.0  # separación a la que se tocan las manos
 ## Puntos de contacto de las cinemáticas, medidos desde el pie del tronco (ajustables en el Inspector).
 @export var root_sit_p1 := Vector2(-98, 0)    # quien juega, recostado contra la raíz
 @export var root_sit_p2 := Vector2(-39, -33)   # la otra persona, sobre la raíz elevada
-@export var floor_p2 := Vector2(-126, 0)       # de pie; P1 queda a _hand_gap a la izquierda
 
 var _stand: float = 0.0     # 0 = en la raíz, 1 = de pie
 var _hands_time: float = 0.0
@@ -179,7 +178,6 @@ func _ready() -> void:
 	if Engine.is_editor_hint():
 		layer.visible = false
 		_dialog.visible = false
-		set_process(false)
 		set_process_unhandled_input(false)
 		_preview()
 		return
@@ -206,7 +204,53 @@ func _preview() -> void:
 		_noa_x = _talk_x(pose)
 	else:
 		_close = 0.0
+	_place_handles()
 	queue_redraw()
+
+
+# --- Marcadores del editor: se arrastran para mover a los personajes ----------
+
+var _handles: Dictionary = {}  # nombre -> última posición puesta
+
+
+func _preview_cam() -> float:
+	return clampf(_x - 500.0, 0.0, TREE_X - 800.0)
+
+
+func _place_handles() -> void:
+	var cam: float = _preview_cam()
+	var spots: Dictionary = {}
+	if vista_previa == 1:
+		for i: int in npcs.size():
+			spots["Vecino%d" % (i + 1)] = Vector2(float(npcs[i][0]) - cam, GROUND)
+	elif vista_previa == 2:
+		spots["JugadorSentado"] = Vector2(TREE_X - cam, GROUND) + root_sit_p1
+		spots["AmigoSentado"] = Vector2(TREE_X - cam, GROUND) + root_sit_p2
+	_handles = spots
+	for child: Node in get_children():
+		if child is Marker2D:
+			(child as Marker2D).visible = spots.has(String(child.name))
+			if spots.has(String(child.name)):
+				(child as Marker2D).position = spots[String(child.name)]
+
+
+func _read_handles() -> void:
+	var base := Vector2(TREE_X - _preview_cam(), GROUND)
+	for key: String in _handles:
+		var marker := get_node_or_null(key) as Marker2D
+		if marker == null or marker.position == _handles[key]:
+			continue
+		_handles[key] = marker.position
+		if key == "JugadorSentado":
+			root_sit_p1 = marker.position - base
+			_noa_x = _talk_x(Pose.SIT)
+		elif key == "AmigoSentado":
+			root_sit_p2 = marker.position - base
+		else:
+			var moved: Array = npcs.duplicate(true)
+			moved[int(key.trim_prefix("Vecino")) - 1][0] = roundf(marker.position.x + _preview_cam())
+			npcs = moved
+		queue_redraw()
 
 
 ## La escena está dibujada para 1152x648: en pantallas más anchas se amplía, pegada al suelo, hasta llenarlas.
@@ -532,6 +576,9 @@ func choose(female: bool) -> void:
 
 
 func _process(delta: float) -> void:
+	if Engine.is_editor_hint():
+		_read_handles()
+		return
 	_time += delta
 	_music(_track())
 	_touch.visible = OS.has_feature("android") and (_stage == Stage.WALK or _stage == Stage.TALK)

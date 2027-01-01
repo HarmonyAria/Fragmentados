@@ -4,3 +4,18 @@
 
 [node name="Demo2" type="Node2D" unique_id=567745102]
 script = ExtResource("1")
+
+[node name="Vecino1" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="Vecino2" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="Vecino3" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="JugadorSentado" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="AmigoSentado" type="Marker2D" parent="."]
+gizmo_extents = 40.0

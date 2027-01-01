@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cd4ntiy58eu6x"]
 
-[ext_resource type="Script" uid="uid://d4nbf13qol53r" path="res://core/components/stats_component.gd" id="1_2btya"]
+[ext_resource type="Script" uid="uid://d4nbf13qol53r" path="res://core/Components/stats_component.gd" id="1_2btya"]
 [ext_resource type="Script" uid="uid://4m63vi26705h" path="res://entities/player/player.gd" id="1_6ys1q"]
-[ext_resource type="Script" uid="uid://c57ed8n3mmfag" path="res://core/components/movement_component.gd" id="2_6ys1q"]
-[ext_resource type="Texture2D" uid="uid://cjjh1uvwrb7w5" path="res://assets/Rey dorado.png" id="2_7dbtj"]
-[ext_resource type="Script" uid="uid://r6dbfsnq7hi4" path="res://core/components/ability_user_component.gd" id="3_7dbtj"]
+[ext_resource type="Script" uid="uid://c57ed8n3mmfag" path="res://core/Components/movement_component.gd" id="2_6ys1q"]
+[ext_resource type="PackedScene" path="res://assets/personajes/rey/rey.tscn" id="2_7dbtj"]
+[ext_resource type="Script" uid="uid://r6dbfsnq7hi4" path="res://core/Components/ability_user_component.gd" id="3_7dbtj"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ticvn"]
 radius = 16.0
@@ -17,7 +17,6 @@ script = ExtResource("1_6ys1q")
 
 [node name="Body" type="Polygon2D" parent="." unique_id=2013559924]
 rotation = -6.2831855
-texture = ExtResource("2_7dbtj")
 polygon = PackedVector2Array(-12, -20, 12, -20, 12, 20, -12, 20)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=406546887]
@@ -41,6 +40,5 @@ metadata/_custom_type_script = "uid://c57ed8n3mmfag"
 script = ExtResource("3_7dbtj")
 metadata/_custom_type_script = "uid://r6dbfsnq7hi4"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=848899878]
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("2_7dbtj")
+[node name="Rey" parent="." instance=ExtResource("2_7dbtj")]
+position = Vector2(3, 33)

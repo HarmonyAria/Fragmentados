@@ -9,3 +9,18 @@ talk = [["Tú", "Hola... Sé que todavía nos falta mucho por conocernos, que ha
 sun_breaks = false
 look_up_page = 16
 final_lines = [["«Quédate un ratito más.»", 24, Color(1, 0.8509804, 0.627451, 1)], ["¡Feliz Año Nuevo!", 38, Color(1, 1, 1, 1)]]
+
+[node name="Vecino1" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="Vecino2" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="Vecino3" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="JugadorSentado" type="Marker2D" parent="."]
+gizmo_extents = 40.0
+
+[node name="AmigoSentado" type="Marker2D" parent="."]
+gizmo_extents = 40.0
