@@ -10,9 +10,6 @@ signal action_judged(judgement: RhythmTypes.Judgement)
 ## Pide un temblor de cámara (lo atiende el CameraShaker del jugador).
 signal camera_shake_requested(strength: float, seconds: float)
 
-const ABILITY_DB_PATH: String = "res://data/abilities/ability_database.tres"
-## false = usa el catálogo en código (ArsenalCatalog), que ya trae los efectos reales.
-const USE_TRES_DATABASE: bool = false
 ## 0.0 = sin inmunidad, 1.0 = inmune total. El protagonista es parcialmente inmune.
 const PROTAGONIST_IMMUNITY: float = 0.4
 ## Tempo del reloj de ritmo fuera de los dominios rítmicos.
@@ -41,10 +38,7 @@ func _ready() -> void:
     for data: DomainData in DomainDefaults.build_all():
         _domains[data.id] = data
 
-    if USE_TRES_DATABASE and ResourceLoader.exists(ABILITY_DB_PATH):
-        ability_database = load(ABILITY_DB_PATH) as AbilityDatabase
-    else:
-        ability_database = ArsenalCatalog.build_database()
+    ability_database = ArsenalCatalog.build_database()
 
 
 # --- Dominios -----------------------------------------------------------

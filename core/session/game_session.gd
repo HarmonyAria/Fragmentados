@@ -9,8 +9,6 @@ static var selected_body: int = 1
 static var female: bool = true
 ## Escena del nivel que se carga al empezar o continuar.
 static var level_scene_path: String = ""
-## Pantalla inicial (a donde vuelve "Guardar y salir").
-static var title_scene_path: String = "res://escenas/demo.tscn"
 ## true = al cargar el nivel hay que restaurar la partida guardada.
 static var pending_load: bool = false
 static var pending_state: Dictionary = {}

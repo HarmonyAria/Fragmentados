@@ -5,7 +5,7 @@ var _fails: int = 0
 
 
 func _ready() -> void:
-	var room: Node = (load("res://escenas/sala_de_poderes.tscn") as PackedScene).instantiate()
+	var room: Node = (load("res://levels/sala_de_poderes/sala_de_poderes.tscn") as PackedScene).instantiate()
 	add_child(room)
 	var player := room.get_node("Player") as PlayerCharacter
 	await _frames(30)

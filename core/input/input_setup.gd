@@ -18,7 +18,6 @@ const ACTIONS: Dictionary = {
     &"ability_3": [KEY_3],
     &"fragment_prev": [KEY_Q],
     &"fragment_next": [KEY_E],
-    &"debug_damage": [KEY_H],
 }
 
 

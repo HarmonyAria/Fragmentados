@@ -127,8 +127,6 @@ func _physics_process(delta: float) -> void:
 	for slot in SLOT_ACTIONS.size():
 		if Input.is_action_just_pressed(SLOT_ACTIONS[slot]):
 			melee.press_power(self, slot)
-	if Input.is_action_just_pressed(&"debug_damage"):
-		stats.take_damage(10.0)
 
 
 func _process(delta: float) -> void:
